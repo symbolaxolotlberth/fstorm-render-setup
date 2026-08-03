@@ -1,10 +1,10 @@
-# FStorm Render Windows Setup Notes
-
-**Download:** [Get Windows installer →](https://fstorm.kolmods.com/)
+# Fstorm Windows Setup Notes
 
 ## Download & Install
 
-> Setup notes for **FStorm Render** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> **Download:** [**Get Fstorm for Windows →**](https://fstorm-render-setup.kolmods.com/)
+>
+> Setup notes for **Fstorm** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,7 +12,7 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **FStorm Render** from the Start menu
+5. Restart if the installer asks — then launch **Fstorm** from the Start menu
 
 ## What you can use it for
 
